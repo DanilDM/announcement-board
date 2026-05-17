@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: lightyellow;
+  color: blueviolet;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid goldenrod;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.category {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.meta {
+  margin: 10px 0;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.pagination a {
+  padding: 8px 12px;
+  border: 1px solid crimson;
+  text-decoration: none;
+}
+
+.pagination .active {
+  background: forestgreen;
+  color: lightsalmon;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.delete-btn {
+  background: palevioletred;
+  color: lightgoldenrodyellow;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
